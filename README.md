@@ -3,8 +3,9 @@
 A beginner ray tracer written in C++ with no external libraries.
 It renders spheres with diffuse lighting and shadows and saves a BMP image.
 
+## Preview
 
-
+![Rendered scene](preview.png)
 
 The picture is saved as `image.bmp`.
 
